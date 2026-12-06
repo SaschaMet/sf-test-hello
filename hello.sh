@@ -1,2 +1,2 @@
 #!/bin/sh
-echo "hello, world"
+echo "hello, ${1:-world}"
